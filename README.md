@@ -2,7 +2,7 @@
 
 ![Classic Radios](preview.png)
 
-Audio logs work like the radios of Classic Zombies : they stay in the map, they show no prompt, and you can play them as many times as you want.
+BO7 Kronos Mod | Audio logs work like the radios of Classic Zombies : they stay in the map, they show no prompt, and you can play them as many times as you want.
 
 ## What it does
 
